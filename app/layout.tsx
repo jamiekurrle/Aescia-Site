@@ -23,16 +23,6 @@ export const metadata: Metadata = {
     'Aescia, Aescia Health, endoscopy prep platform, colonoscopy prep, GLP-1 peri-procedural management, no-show reduction, US ambulatory surgery centre software, post-discharge check-ins, nurse alerts, cardiothoracic discharge, specialty clinic workflow, James Kurrle, District 3 Concordia',
   alternates: {
     canonical: '/',
-    languages: {
-      'en-AU': '/',
-      'en-CA': '/',
-      'en-US': '/',
-      'fr-CA': '/',
-      'es-US': '/',
-      'zh-Hans': '/',
-      ar: '/',
-      vi: '/',
-    },
   },
   openGraph: {
     title: 'Aescia — pre-procedure software for endoscopy ASCs and specialty clinics',

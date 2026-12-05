@@ -1,9 +1,15 @@
+import type { Metadata } from 'next'
 import { SiteNav } from '@/components/site-nav'
+import { usAlternates } from '@/lib/au-pages'
 import { EditorialHero } from '@/components/editorial-hero'
 import { QuestionField } from '@/components/question-field'
 import { HomeTrust } from '@/components/home-trust'
 import { Footer } from '@/components/footer'
 import { medicalStudySchema, softwareApplicationSchema, webPageSchema } from '@/lib/schema'
+
+export const metadata: Metadata = {
+  alternates: usAlternates('/'),
+}
 
 const homePageSchema = webPageSchema({
   url: '/',

@@ -14,13 +14,18 @@ const SITE_URL = 'https://www.aesciahealth.com'
 // this cannot drift from the structured data emitted on the pages.
 export function GET() {
   const facts = {
-    name: 'Aescia',
+    name: 'Aescia Health',
+    alternateName: 'Aescia',
     legalName: 'Aescia Pty Ltd',
     url: SITE_URL,
     description: organizationSchema.description,
     foundingDate: organizationSchema.foundingDate,
     locations: ['Sydney, Australia', 'Montréal, Canada'],
     areaServed: ['Australia', 'Canada', 'United States', 'United Kingdom'],
+    regionalSites: {
+      Australia: `${SITE_URL}/au`,
+      'United States': SITE_URL,
+    },
     identifiers: {
       ABN: '96 687 840 517',
       'NSW Government Supplier ID': '12460268',

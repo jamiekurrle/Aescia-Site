@@ -80,6 +80,11 @@ export function Footer() {
               <li className="font-mono text-[12px]">NEQ 1181312316</li>
               <li className="pt-2">Sydney, Australia</li>
               <li>Montréal, Canada</li>
+              <li className="pt-2">
+                <a href="/au?region=au" className="text-foreground/75 hover:text-foreground underline decoration-foreground/25 underline-offset-2 transition-colors">
+                  Australian site
+                </a>
+              </li>
             </ul>
           </div>
         </div>

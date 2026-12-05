@@ -1,3 +1,4 @@
+import { usAlternates } from '@/lib/au-pages'
 import type { Metadata } from 'next'
 import { SiteNav } from '@/components/site-nav'
 import { Footer } from '@/components/footer'
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
   title: 'Frequently asked questions about the platform',
   description:
     'Plain answers about Aescia: what each product does, the SAFE-Discharge trial, integrations, pricing, and how to engage.',
-  alternates: { canonical: '/faq' },
+  alternates: usAlternates('/faq'),
   openGraph: {
     title: 'FAQ | Aescia',
     description: 'Plain answers about Aescia for Hospitals, Aescia for Clinics, and the SAFE-Discharge trial.',
@@ -31,7 +32,7 @@ const sections: { eyebrow: string; items: FAQItem[] }[] = [
     items: [
       {
         q: 'What is Aescia?',
-        a: 'Aescia is a continuous-care platform for the weeks between a high-acuity discharge and the next clinical appointment. It is a privately held healthtech company with operations in Sydney, Australia and Montréal, Canada. Aescia builds two products on one pathway engine: Aescia for Hospitals, post-discharge check-ins and nurse alerts on each hospital\'s own rules, and Aescia for Clinics, a workflow and patient-preparation platform for specialty clinics.',
+        a: 'Aescia Health builds patient-pathway software on one engine. Aescia for Clinics prepares endoscopy patients before the procedure: bowel-prep instructions, medication handling, readiness checks and refilling freed list slots. Aescia for Hospitals runs post-discharge check-ins and nurse alerts on each hospital\'s own rules. It is a privately held healthtech company operating from Sydney, Australia and Montréal, Canada.',
       },
       {
         q: 'Who founded Aescia?',

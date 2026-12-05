@@ -1,3 +1,4 @@
+import { usAlternates } from '@/lib/au-pages'
 import type { Metadata } from 'next'
 import { SiteNav } from '@/components/site-nav'
 import { Footer } from '@/components/footer'
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
   title: 'Aescia for Clinics design-partner program for first customers',
   description:
     'Aescia\'s structured program for the first ambulatory surgery centres deploying the Clinics product. Success metric, baseline, and measurement method agreed in writing before the pilot starts. Commercial terms negotiated per deal.',
-  alternates: { canonical: '/design-partner' },
+  alternates: usAlternates('/design-partner'),
   openGraph: {
     title: 'Design-partner program | Aescia',
     description:
