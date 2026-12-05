@@ -15,7 +15,7 @@ export const dict: Record<string, Record<string, string>> = {
 
     'faq.company.eyebrow': 'Company',
     'faq.company.q1.q': 'What is Aescia?',
-    'faq.company.q1.a': 'Aescia is a continuous-care platform for the weeks between a high-acuity discharge and the next clinical appointment. It is a privately held healthtech company with operations in Sydney, Australia and Montréal, Canada. Aescia builds two products on one pathway engine: Aescia for Hospitals, post-discharge check-ins and nurse alerts on each hospital\'s own rules, and Aescia for Clinics, a workflow and patient-preparation platform for specialty clinics.',
+    'faq.company.q1.a': 'Aescia Health builds patient-pathway software on one engine. Aescia for Clinics prepares endoscopy patients before the procedure: bowel-prep instructions, medication handling, readiness checks and refilling freed list slots. Aescia for Hospitals runs post-discharge check-ins and nurse alerts on each hospital\'s own rules. It is a privately held healthtech company operating from Sydney, Australia and Montréal, Canada.',
     'faq.company.q2.q': 'Who founded Aescia?',
     'faq.company.q2.a': 'Aescia was founded by James Kurrle, a hospital doctor with critical care experience who trained and practised across rural and metropolitan New South Wales (Wagga Wagga and Sydney), and Vasken Dermardiros, a machine-learning PhD from Concordia University. James is the Chief Executive Officer and authors the clinical pathway engine. Vasken is the Chief Technology Officer and leads hosting, AI inference, electronic medical record integration, and pathway authoring infrastructure.',
     'faq.company.q3.q': 'When was Aescia founded?',

@@ -34,7 +34,7 @@ export const organizationSchema = {
     height: 512,
   },
   description:
-    'A continuous-care platform for structured patient follow-up and specialty-clinic workflow. Aescia for Hospitals provides post-discharge check-ins and nurse alerts, on each hospital\'s own rules, and is used in the SAFE-Discharge trial at Royal Prince Alfred Hospital. Aescia for Clinics is a workflow platform for specialty clinics.',
+    "Aescia Health builds patient-pathway software on one engine. Aescia for Clinics prepares endoscopy patients before the procedure: bowel-prep instructions, medication handling, readiness checks and refilling freed list slots. Aescia for Hospitals runs post-discharge check-ins and nurse alerts on each hospital's own rules. Aescia for Hospitals is used in the SAFE-Discharge trial at Royal Prince Alfred Hospital.",
   email: 'contact@aesciahealth.com',
   foundingDate: '2025',
   slogan: 'A continuous-care platform for the weeks that matter.',

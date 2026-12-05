@@ -1,3 +1,4 @@
+import { usAlternates } from '@/lib/au-pages'
 import type { Metadata } from 'next'
 import { SiteNav } from '@/components/site-nav'
 import { Footer } from '@/components/footer'
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
   title: 'Reduce the inadequate bowel prep rate at an ASC with software',
   description:
     'Inadequate bowel preparation is common, with addressable risk factors (Beran 2024, n=358,257). Aescia for Clinics delivers clinician-authored, timed, coached prep pathways.',
-  alternates: { canonical: '/bowel-prep-software' },
+  alternates: usAlternates('/bowel-prep-software'),
   openGraph: {
     title: 'Reduce inadequate bowel prep at an ASC | Aescia for Clinics',
     description:

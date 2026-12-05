@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
+import { US_TO_AU } from '@/lib/au-pages'
 
 // Canonical host is https://www.aesciahealth.com.
 //
@@ -23,6 +24,9 @@ export async function proxy(req: NextRequest) {
     url.port = '' // default 443; guards against a port leaking into the redirect
     return NextResponse.redirect(url, 308)
   }
+
+  const regionRedirect = auRegionRedirect(req)
+  if (regionRedirect) return regionRedirect
 
   // Markdown for agents: when a client requests text/markdown, serve the
   // curated /llms-full.txt instead of the HTML page. Browsers never send this
@@ -169,4 +173,35 @@ function rpahGatePage(wrong: boolean) {
   });
 </script>
 </body></html>`
+}
+
+// Australian visitors. A page with an Australian version (see lib/au-pages.ts)
+// sends a visitor whose IP is in Australia (Vercel's x-vercel-ip-country) to
+// that version with a temporary redirect. A choice made with ?region=au or
+// ?region=us is kept in a cookie for a year and beats the IP, so anyone can
+// move between the two sites. Crawlers and AI agents are never redirected:
+// each site stays indexable at its own address, linked by hreflang.
+const BOT_UA = /bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|google|bing|chatgpt|gpt|claude|anthropic|perplexity|curl|wget|python|headless|lighthouse/i
+const REGION_COOKIE = 'aescia_region'
+
+function auRegionRedirect(req: NextRequest): NextResponse | null {
+  if (req.method !== 'GET') return null
+  const url = req.nextUrl
+  const chosen = url.searchParams.get('region')
+  if (chosen === 'au' || chosen === 'us') {
+    const clean = url.clone()
+    clean.searchParams.delete('region')
+    const res = NextResponse.redirect(clean, 307)
+    res.cookies.set(REGION_COOKIE, chosen, { path: '/', maxAge: 60 * 60 * 24 * 365, sameSite: 'lax' })
+    return res
+  }
+  const auPath = US_TO_AU[url.pathname]
+  if (!auPath) return null
+  if (BOT_UA.test(req.headers.get('user-agent') || '')) return null
+  const cookie = req.cookies.get(REGION_COOKIE)?.value
+  const region = cookie ?? (req.headers.get('x-vercel-ip-country') === 'AU' ? 'au' : null)
+  if (region !== 'au') return null
+  const dest = url.clone()
+  dest.pathname = auPath
+  return NextResponse.redirect(dest, 307)
 }

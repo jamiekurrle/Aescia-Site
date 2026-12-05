@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { OPEN_ROLES } from '@/lib/careers'
+import { AU_PAGES, auPath } from '@/lib/au-pages'
 
 const SITE_URL = 'https://www.aesciahealth.com'
 
@@ -64,5 +65,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  return [...staticEntries, ...careerEntries]
+  // Australian site (/au). Same domain, en-AU, linked to the US pages by hreflang.
+  const auEntries = AU_PAGES.map((p) => ({
+    url: `${SITE_URL}${auPath(p.slug)}`,
+    lastModified: now,
+    changeFrequency: 'monthly' as const,
+    priority: p.slug ? 0.85 : 0.95,
+  }))
+
+  return [...staticEntries, ...careerEntries, ...auEntries]
 }

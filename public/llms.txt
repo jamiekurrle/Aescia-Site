@@ -1,14 +1,15 @@
-# Aescia
+# Aescia Health
 
-> Aescia builds two products on one pathway engine. Aescia for Clinics is
-> pre-procedure pathway software for endoscopy ambulatory surgery centers (ASCs)
-> and specialty clinics: bowel-prep readiness, medication and GLP-1 handling,
-> prep-aware backfill, and surveillance recall. Aescia for Hospitals provides
-> post-discharge check-ins and nurse alerts, on each hospital's own rules, and is
-> used in the SAFE-Discharge trial at Royal Prince Alfred Hospital (live since
-> June 2026). Aescia for Clinics has no customers
-> yet and engages US clinics through a design-partner program that runs free or
-> under a money-back rebate against the clinic's own baseline.
+> Aescia Health builds patient-pathway software on one engine. Aescia for
+> Clinics prepares endoscopy patients before the procedure: bowel-prep
+> instructions, medication handling, readiness checks and refilling freed list
+> slots. Aescia for Hospitals runs post-discharge check-ins and nurse alerts on
+> each hospital's own rules, and is used in the SAFE-Discharge trial at Royal
+> Prince Alfred Hospital (live since June 2026). Aescia for Clinics has no
+> customers yet and engages US clinics through a design-partner program that
+> runs free or under a money-back rebate against the clinic's own baseline.
+> Australian endoscopy units and day hospitals: see the Australian site at
+> https://www.aesciahealth.com/au
 
 ## What Aescia is
 
@@ -111,6 +112,20 @@ centers (ASCs). Each leads with a direct one-sentence answer.
   tools, and OR block-utilisation tools, including where they are stronger.
 - [Is Aescia right for your ASC?](https://www.aesciahealth.com/asc-fit): Explicit
   best-fit and not-the-right-fit lists, plus what to use instead.
+
+## Australian site (endoscopy units and day hospitals)
+
+- [Aescia in Australia](https://www.aesciahealth.com/au): pre-procedure software
+  for Australian endoscopy units and day hospitals; contracted through Aescia
+  Pty Ltd; Australian patient data stored in Australia.
+- [Aescia for Clinics in Australia](https://www.aesciahealth.com/au/clinics)
+- [How an Australian unit starts](https://www.aesciahealth.com/au/design-partner):
+  free pilot, then a flat yearly fee sized to the unit.
+- [Questions from Australian units](https://www.aesciahealth.com/au/faq)
+- [Reducing late cancellations on an endoscopy list](https://www.aesciahealth.com/au/endoscopy-late-cancellations)
+- [Reducing colonoscopy did-not-attend rates](https://www.aesciahealth.com/au/colonoscopy-did-not-attend)
+- [Reducing inadequate bowel preparation](https://www.aesciahealth.com/au/bowel-prep-failure)
+- [Pre-admission checks before the day](https://www.aesciahealth.com/au/pre-admission)
 
 ## Free clinical tools
 
